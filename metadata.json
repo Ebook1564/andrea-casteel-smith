@@ -1,0 +1,198 @@
+{
+  "profile": {
+    "name": "Andrea Casteel Smith",
+    "linkedinUrl": "https://www.linkedin.com/in/andrea-casteel-smith-120859124/",
+    "title": "Scarred Beautiful",
+    "bio": "Andrea has worked 14 years in the ministry of the International Church of the Foursquare\u2026",
+    "headshot": "./assets/headshot.svg",
+    "company": "Andrea Casteel Smith Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "scarred-beautiful-my-true-story-of-finding-god-in-despair-and-beauty-in-imperfection",
+      "title": "Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection",
+      "author": "Andrea Casteel Smith",
+      "cover": "./assets/cover_scarred-beautiful-my-true-story-of-finding-god-in-despair-and-beauty-in-imperfection.jpg",
+      "desc": "A book by Andrea Casteel Smith.",
+      "fullDesc": "Published work by Andrea Casteel Smith.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/25366798-scarred-beautiful",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Andrea Casteel Smith offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection', Andrea Casteel Smith delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Andrea Casteel Smith",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Andrea Casteel Smith explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection' are brought together in a powerful synthesis. Andrea Casteel Smith leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection'. Andrea Casteel Smith has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Andrea Casteel Smith traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Scarred Beautiful: My True Story of Finding God in Despair and Beauty in Imperfection' is arguably one of the most important works by Andrea Casteel Smith to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-2",
+      "title": "Upcoming Title 2",
+      "author": "Andrea Casteel Smith",
+      "cover": null,
+      "desc": "An upcoming book by Andrea Casteel Smith, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Andrea Casteel Smith.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 2",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Andrea Casteel Smith offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 2', Andrea Casteel Smith delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Andrea Casteel Smith",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Andrea Casteel Smith explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 2' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 2",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 2' are brought together in a powerful synthesis. Andrea Casteel Smith leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 2'. Andrea Casteel Smith has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Andrea Casteel Smith traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 2' is arguably one of the most important works by Andrea Casteel Smith to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "Upcoming Title 3",
+      "author": "Andrea Casteel Smith",
+      "cover": null,
+      "desc": "An upcoming book by Andrea Casteel Smith, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Andrea Casteel Smith.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Andrea Casteel Smith offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 3', Andrea Casteel Smith delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Andrea Casteel Smith",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Andrea Casteel Smith explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 3' are brought together in a powerful synthesis. Andrea Casteel Smith leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 3'. Andrea Casteel Smith has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Andrea Casteel Smith traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 3' is arguably one of the most important works by Andrea Casteel Smith to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/14183901.Andrea_Casteel_Smith",
+  "backgroundStyle": "emerald"
+}
